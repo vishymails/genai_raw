@@ -1,0 +1,23 @@
+{
+  "company": "Acme Robotics",
+  "articles": [
+    {
+      "id": 1,
+      "title": "Getting Started with Warehouse Robots",
+      "author": "Dana Kim",
+      "content": "This article walks new operators through the daily startup checklist for Acme's autonomous warehouse robots, covering battery checks, sensor calibration, and safety zone verification."
+    },
+    {
+      "id": 2,
+      "title": "Troubleshooting Navigation Errors",
+      "author": "Sam Okafor",
+      "content": "Navigation errors are most commonly caused by reflective flooring interfering with LIDAR sensors. This guide covers the five most common error codes and their fixes."
+    },
+    {
+      "id": 3,
+      "title": "Scheduling Preventive Maintenance",
+      "author": "Dana Kim",
+      "content": "Preventive maintenance should be scheduled every 500 operating hours. This article explains how to set up automated maintenance reminders in the fleet management dashboard."
+    }
+  ]
+}

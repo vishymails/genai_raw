@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <product id="1">
+        <name>Warehouse Bot X1</name>
+        <category>Autonomous Mobile Robots</category>
+        <price currency="USD">42000</price>
+    </product>
+    <product id="2">
+        <name>Pick Assist Arm P200</name>
+        <category>Robotic Arms</category>
+        <price currency="USD">18500</price>
+    </product>
+</catalog>

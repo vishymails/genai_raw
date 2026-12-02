@@ -1,0 +1,19 @@
+From: dana.kim@acmerobotics.example
+To: fleet-ops@acmerobotics.example
+Subject: Reminder: Preventive maintenance due this week
+Date: Mon, 10 Aug 2026 09:15:00 -0700
+Content-Type: text/plain; charset="utf-8"
+
+Hi team,
+
+Just a reminder that units WBX1-014 and WBX1-022 are both due for their 500-hour
+preventive maintenance check this week. Please schedule downtime with the floor
+supervisor before Friday.
+
+Checklist:
+- Battery health check
+- LIDAR sensor calibration
+- Wheel and caster inspection
+
+Thanks,
+Dana

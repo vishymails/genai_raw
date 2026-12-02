@@ -1,0 +1,11 @@
+LangChain Document Loaders — Sample Text File
+
+LangChain document loaders are responsible for loading data from a huge number of different
+sources into a standard format: a list of `Document` objects. Each `Document` has two main
+attributes: `page_content` (a string with the actual text) and `metadata` (a dictionary with
+information about the source, such as a file path, page number, or URL).
+
+Document loaders are typically the very first step in a Retrieval-Augmented Generation (RAG)
+pipeline: Load -> Split -> Embed -> Store -> Retrieve -> Generate.
+
+This file is used by the TextLoader example.
